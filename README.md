@@ -1,3 +1,6 @@
+> [!WARNING]
+> Deprecated: replaced by [LazyDB](https://github.com/ike-forge/lazydb), which covers PostgreSQL and Cassandra in one TUI. This repo is no longer maintained.
+
 # LazyPg
 
 **Your Postgres database, a few keystrokes away.**
